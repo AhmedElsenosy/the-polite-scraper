@@ -1,0 +1,14 @@
+# cached HTML pages — hundreds of files, regenerated on every run, never committed
+cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# editor/OS noise
+.vscode/
+.idea/
+.DS_Store
